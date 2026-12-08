@@ -1,0 +1,6 @@
+2026-12-08 18:58:24 INFO  A_BaseTest:16 - Base URI initialized: https://fakestoreapi.com
+2026-12-08 18:58:24 INFO  A_BaseTest:12 - Fetching product details...
+2026-12-08 18:58:26 INFO  A_BaseTest:16 - Base URI initialized: https://fakestoreapi.com
+2026-12-08 18:58:26 INFO  A_BaseTest:18 - Adding product to cart...
+2026-12-08 18:58:27 INFO  A_BaseTest:16 - Base URI initialized: https://fakestoreapi.com
+2026-12-08 18:58:27 INFO  A_BaseTest:11 - Deleting cart ID: 11

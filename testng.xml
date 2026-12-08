@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+    <test name="Test">
+        <classes>
+            <class name="testcases.B_ProductDetailsTest"/>
+            <class name="testcases.C_AddProductTest"/>
+            <class name="testcases.D_DeleteProductTest"/>
+        </classes>
+    </test>
+</suite>
